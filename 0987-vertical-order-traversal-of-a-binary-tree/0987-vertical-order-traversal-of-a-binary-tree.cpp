@@ -14,9 +14,9 @@ public:
     vector<vector<int>> verticalTraversal(TreeNode* root) {
 
         vector<vector<int>> ans;
-        if(root==NULL){
-            return ans;
-        }
+        // if(root==NULL){
+        //     return ans;
+        // }
         map<int,map<int,multiset<int>>> nodes;
         queue<pair<TreeNode*,pair<int,int>>> todo;
         todo.push({root,{0,0}});
