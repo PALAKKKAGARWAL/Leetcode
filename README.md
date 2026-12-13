@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0169-majority-element) |
 | [0216-combination-sum-iii](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0216-combination-sum-iii) |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0260-single-number-iii) |
 | [0410-split-array-largest-sum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0451-sort-characters-by-frequency](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -361,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -491,4 +495,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0173-binary-search-tree-iterator) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
