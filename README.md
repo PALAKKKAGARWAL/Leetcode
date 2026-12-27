@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0260-single-number-iii) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0200-number-of-islands) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Trie
 |  |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -462,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -508,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/PALAKKKAGARWAL/Leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
