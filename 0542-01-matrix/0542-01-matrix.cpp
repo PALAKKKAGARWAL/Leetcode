@@ -31,7 +31,7 @@ public:
 
                 if(nrow >= 0 && nrow < m &&
                    ncol >= 0 && ncol < n &&
-                   !vis[nrow][ncol] ) {
+                   !vis[nrow][ncol]) {
                     vis[nrow][ncol]=1;
                     q.push({{nrow,ncol}, steps + 1});
                    }
